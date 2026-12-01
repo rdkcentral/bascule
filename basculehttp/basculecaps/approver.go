@@ -11,8 +11,8 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/internal/prefix"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/internal/prefix"
 )
 
 const (

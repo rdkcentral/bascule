@@ -6,7 +6,7 @@ package basculehttp
 import (
 	"net/http"
 
-	"github.com/xmidt-org/bascule"
+	"github.com/rdkcentral/bascule"
 )
 
 // AsValidator an HTTP-specific version of bascule.AsValidator.  This function

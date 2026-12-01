@@ -9,9 +9,9 @@ import (
 	"net/http"
 	"net/netip"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/internal/boundedcache"
-	"github.com/xmidt-org/bascule/internal/prefix"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/internal/boundedcache"
+	"github.com/rdkcentral/bascule/internal/prefix"
 )
 
 // The errors CIDRApprover.Approve returns.  Each is joined with

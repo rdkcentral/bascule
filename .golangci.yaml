@@ -167,7 +167,7 @@ formatters:
   settings:
     goimports:
       local-prefixes:
-        - github.com/xmidt-org
+        - github.com/rdkcentral
 
 issues:
   max-issues-per-linter: 0

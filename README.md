@@ -2,11 +2,15 @@
 
 Authentication and authorization for Go services, with first-class HTTP support.
 
-[![Build Status](https://github.com/xmidt-org/bascule/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/bascule/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/xmidt-org/bascule/branch/main/graph/badge.svg)](https://app.codecov.io/gh/xmidt-org/bascule/tree/main)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/bascule/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/bascule.svg)](https://github.com/xmidt-org/bascule/releases)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/bascule)](https://pkg.go.dev/github.com/xmidt-org/bascule)
+[![Build Status](https://github.com/rdkcentral/bascule/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/bascule/actions/workflows/ci.yml)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/bascule/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/bascule.svg)](https://github.com/rdkcentral/bascule/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/bascule)](https://pkg.go.dev/github.com/rdkcentral/bascule)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/bascule](https://github.com/xmidt-org/bascule).
+> The Go module path is now `github.com/rdkcentral/bascule`. To migrate, change
+> imports of `github.com/xmidt-org/bascule` to `github.com/rdkcentral/bascule`.
 
 Bascule turns a request's credentials into a **Token**, checks that the Token
 is acceptable, and then decides whether that Token may do what the request
@@ -63,7 +67,7 @@ resource being protected, `R`. For HTTP both are `*http.Request`.
 ## Install
 
 ```sh
-go get github.com/xmidt-org/bascule
+go get github.com/rdkcentral/bascule
 ```
 
 Go 1.27 or later is required.
@@ -81,14 +85,14 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehash"
-	"github.com/xmidt-org/bascule/basculehttp"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehash"
+	"github.com/rdkcentral/bascule/basculehttp"
 )
 
 func main() {
 	// Digests are produced out of band, for example with:
-	//   go run github.com/xmidt-org/bascule/cmd/hash bcrypt 'the password'
+	//   go run github.com/rdkcentral/bascule/cmd/hash bcrypt 'the password'
 	var users basculehash.Store
 	users.Set(context.Background(), "joe", basculehash.Digest("$2a$10$..."))
 
@@ -362,7 +366,7 @@ drift from the code.
   including the decision table for each mode.
 - [`docs/adr/`](docs/adr/) records design decisions and the alternatives
   that were rejected.
-- [pkg.go.dev](https://pkg.go.dev/github.com/xmidt-org/bascule) has the full
+- [pkg.go.dev](https://pkg.go.dev/github.com/rdkcentral/bascule) has the full
   API reference, with the same examples shown next to the types they use.
 
 ## Versioning

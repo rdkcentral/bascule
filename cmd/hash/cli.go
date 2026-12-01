@@ -9,7 +9,7 @@ import (
 	"github.com/alecthomas/kong"
 	"golang.org/x/crypto/bcrypt"
 
-	"github.com/xmidt-org/bascule/basculehash"
+	"github.com/rdkcentral/bascule/basculehash"
 )
 
 const (

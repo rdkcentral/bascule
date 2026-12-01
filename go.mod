@@ -1,4 +1,4 @@
-module github.com/xmidt-org/bascule
+module github.com/rdkcentral/bascule
 
 go 1.27.1
 
