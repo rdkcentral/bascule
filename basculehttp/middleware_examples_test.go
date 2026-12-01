@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/xmidt-org/bascule"
+	"github.com/rdkcentral/bascule"
 )
 
 // ExampleMiddleware_basicauth illustrates how to use a basculehttp Middleware with

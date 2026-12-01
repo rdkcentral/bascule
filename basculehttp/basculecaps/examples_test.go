@@ -12,8 +12,8 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehttp/basculecaps"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehttp/basculecaps"
 )
 
 // exampleToken is a Token that carries capabilities.  A JWT parsed by

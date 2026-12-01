@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"net/http/httptest"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehttp/basculecaps"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehttp/basculecaps"
 )
 
 // capabilitiesToken is a Token that carries capabilities, as a JWT parsed by

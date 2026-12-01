@@ -6,7 +6,7 @@ package basculehttp
 import (
 	"net/http"
 
-	"github.com/xmidt-org/bascule"
+	"github.com/rdkcentral/bascule"
 )
 
 // NewAuthorizer is a convenient wrapper around bascule.NewAuthorizer.

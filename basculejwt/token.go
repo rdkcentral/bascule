@@ -10,7 +10,7 @@ import (
 
 	"github.com/lestrrat-go/jwx/v4/jwt"
 
-	"github.com/xmidt-org/bascule"
+	"github.com/rdkcentral/bascule"
 )
 
 // CapabilitiesKey is the JWT claims key where capabilities are expected.

@@ -6,7 +6,7 @@ package basculecaps
 import (
 	"regexp"
 
-	"github.com/xmidt-org/bascule/internal/boundedcache"
+	"github.com/rdkcentral/bascule/internal/boundedcache"
 )
 
 // DefaultCacheSize is the number of compiled capability URL patterns an

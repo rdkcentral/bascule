@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/xmidt-org/bascule"
+	"github.com/rdkcentral/bascule"
 )
 
 // ExampleWithChallenges tells clients how to authenticate.  Each configured

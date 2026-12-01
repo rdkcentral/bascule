@@ -11,9 +11,9 @@ import (
 
 	"golang.org/x/crypto/bcrypt"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehash"
-	"github.com/xmidt-org/bascule/basculehttp"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehash"
+	"github.com/rdkcentral/bascule/basculehttp"
 )
 
 // ExampleBcrypt shows how to produce a digest and later check a password
@@ -38,7 +38,7 @@ func ExampleBcrypt() {
 // checking each password against a bcrypt digest held in a Store.
 func ExampleNewValidator() {
 	// Digests are normally produced out of band, for example with
-	// `go run github.com/xmidt-org/bascule/cmd/hash bcrypt 'the password'`,
+	// `go run github.com/rdkcentral/bascule/cmd/hash bcrypt 'the password'`,
 	// and loaded from configuration.  Store implements encoding/json for that.
 	digest, _ := basculehash.Bcrypt{Cost: bcrypt.MinCost}.Hash([]byte("secret"))
 

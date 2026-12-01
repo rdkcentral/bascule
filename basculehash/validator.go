@@ -7,7 +7,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/xmidt-org/bascule"
+	"github.com/rdkcentral/bascule"
 )
 
 type matcherValidator[S any] struct {

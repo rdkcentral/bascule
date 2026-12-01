@@ -16,8 +16,8 @@ import (
 	"github.com/lestrrat-go/jwx/v4/jwk"
 	"github.com/lestrrat-go/jwx/v4/jwt"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculejwt"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculejwt"
 )
 
 // newKeys returns a signing key and the key set a verifier would hold.

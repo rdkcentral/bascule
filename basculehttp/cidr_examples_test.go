@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"net/netip"
 
-	"github.com/xmidt-org/bascule"
+	"github.com/rdkcentral/bascule"
 )
 
 // newCIDRHandler protects a no-op handler with a CIDR approver built from opts,
